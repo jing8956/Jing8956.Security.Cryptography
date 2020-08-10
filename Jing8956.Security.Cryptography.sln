@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.30404.54
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F2A71F9B-5D33-465A-A702-920D77279786}") = "Adler32", "Jing8956.Security.Cryptography.Adler32\Jing8956.Security.Cryptography.Adler32.fsproj", "{99EAE582-DEAD-45FD-AF86-1D14457CFAEF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{99EAE582-DEAD-45FD-AF86-1D14457CFAEF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{99EAE582-DEAD-45FD-AF86-1D14457CFAEF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{99EAE582-DEAD-45FD-AF86-1D14457CFAEF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{99EAE582-DEAD-45FD-AF86-1D14457CFAEF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2ADB76EF-968D-47E7-8044-AE28096C1A6C}
+	EndGlobalSection
+EndGlobal
