@@ -1,11 +1,42 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFramework>netstandard2.0</TargetFramework>
-  </PropertyGroup>
+    <AssemblyName>Jing8956.Security.Cryptography.Adler32</AssemblyName>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <RootNamespace>Jing8956.Security.Cryptography</RootNamespace>
+    <FileVersion>1.0.0.0</FileVersion>
+    
+    <Title>Jing8956.Security.Cryptography.Adler32</Title>
+    <PackageId>Jing8956.Security.Cryptography.Adler32</PackageId>
+    <PackageVersion>1.0.0</PackageVersion>
+    <PackageTags>Adler32 Checksum</PackageTags>
 
+    <Description>.Net Adler32 算法，使用方式与 System.Security.Cryptography.MD5 相同</Description>
+    <Authors>jing8956</Authors>
+    <Copyright>© 2020 - jing8956</Copyright>
+    <Company></Company>
+
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageIcon>https://jing8956.azurewebsites.net/Assets/jing8956-128x128.png</PackageIcon>
+    <PackageIconUrl>https://jing8956.azurewebsites.net/Assets/jing8956-128x128.png</PackageIconUrl>
+    <PackageProjectUrl>https://jing8956.visualstudio.com/Libraries</PackageProjectUrl>
+    <RepositoryUrl>https://jing8956.visualstudio.com/Libraries/_git/Jing8956.Security.Cryptography</RepositoryUrl>
+    <RepositoryType>Git</RepositoryType>
+    <RepositoryBranch>master</RepositoryBranch>
+    <RepositoryCommit></RepositoryCommit>
+	  
+    <TargetFrameworks>net5.0;netstandard2.1;netstandard2.0;net45;net40;net20</TargetFrameworks>
+    <LangVersion>preview</LangVersion>
+    <DisableImplicitFSharpCoreReference Condition="'$(TargetFramework)' == 'net40' or '$(TargetFramework)' == 'net20'">True</DisableImplicitFSharpCoreReference>
+    <DisableImplicitSystemValueTupleReference>True</DisableImplicitSystemValueTupleReference>
+  </PropertyGroup>
+  
+  <ItemGroup Condition="'$(TargetFramework)' == 'net40' or '$(TargetFramework)' == 'net20'">
+    <PackageReference Include="FSharp.Core" Version="4.1.18" />
+  </ItemGroup>
+	
   <ItemGroup>
-    <Compile Include="Library.fs" />
+    <Compile Include="Adler32.fs" />
   </ItemGroup>
 
 </Project>
